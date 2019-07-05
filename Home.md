@@ -7,4 +7,4 @@ This page will contain useful links to help getting started:
 3. ReactiveTrader JIRA board: https://weareadaptive.atlassian.net/secure/RapidBoard.jspa?rapidView=87&projectKey=ARTP
 4. ReactiveTrader GitHub: https://github.com/AdaptiveConsulting/ReactiveTraderCloud/
 5. ReactiveTrade builds (CI): https://circleci.com/gh/AdaptiveConsulting/ReactiveTraderCloud
-6. ReativeTrade Repo (to clone from): 
+6. ReativeTrade Repo (to clone from): git@github.com:AdaptiveConsulting/ReactiveTraderCloud.git
